@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><!--Adaptar diseño a distintas resoluciones-->
+<title> Recetas: Contacto</title>
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+
+<header>
+  <h1>Recetas rapidas y sencillas</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="pages/noticias.html">Noticias</a></li>
+      <li><a href="pages/recetas.html">Recetas</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <h2>Formulario de contacto</h2>
+
+  <!-- cambia el correo para probar -->
+  <form action="mailto:julencollado098@gmail.com" method="get">
+    <fieldset>
+
+      <p>
+        <label for="nombre">Nombre</label><br>
+        <input type="text" id="nombre" name="nombre">
+      </p>
+
+      <p>
+        <label for="email">Email</label><br>
+        <input type="text" id="email" name="email">
+      </p>
+
+      <p>
+        <label for="asunto">Asunto</label><br>
+        <input type="text" id="asunto" name="asunto">
+      </p>
+
+      <p>
+        <label for="mensaje">Mensaje</label><br>
+        <textarea id="mensaje" name="mensaje" rows="6" cols="30"></textarea>
+      </p>
+
+      <p>
+        <input type="submit" value="Enviar">
+      </p>
+    </fieldset>
+  </form>
+
+  <!-- con GET se ven los datos en la barra de naavegacion. Para tmas confidenciales se usaria POST -->
+</section>
+
+<aside>
+  <h2>Ayuda</h2>
+  <p>Al darle a enviar, se abrirá el correo.</p>
+</aside>
+
+</main>
+
+<footer>
+  <p>© 2025 Recetas sencillas</p>
+</footer>
+
+</body>
+</html>
